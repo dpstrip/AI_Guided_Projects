@@ -211,3 +211,5 @@ Documentation and plan.md updates:
 Proposed next task:
 Human approval requested:
 ```
+
+Stop after presenting this summary. Wait for human direction.
